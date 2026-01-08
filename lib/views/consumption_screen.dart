@@ -78,7 +78,7 @@ class ConsumptionScreenState extends State<ConsumptionScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Half Full"),
+        title: const Text("Half Full"),
         actions: [
           IconButton(
             onPressed: _openProfile,
@@ -97,7 +97,7 @@ class ConsumptionScreenState extends State<ConsumptionScreen> {
               height: 260,
             ),
             Text(formatNumberToLiter(_controller.getConsumption().consumption)),
-            Text("Remaining to drink for the day:"),
+            const Text("Remaining to drink for the day:"),
             Text(formatNumberToLiter(_controller.remainingToDrink())),
             Text(
               "Today's goal: ${formatNumberToLiter(_controller.getConsumption().dayGoal)}",

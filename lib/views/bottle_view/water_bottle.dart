@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 
 class WaterBottle extends StatefulWidget {
   const WaterBottle({
-    Key? key,
+    super.key,
     this.width = 120,
     this.height = 240,
     this.animationDuration = const Duration(milliseconds: 600),
-  }) : super(key: key);
+  });
 
   final double width;
   final double height;

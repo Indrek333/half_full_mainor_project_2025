@@ -149,7 +149,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
               const SizedBox(height: 16),
               DropdownButtonFormField<Gender>(
-                value: _selectedGender,
+                initialValue: _selectedGender,
                 decoration: const InputDecoration(
                   labelText: 'Gender',
                   border: OutlineInputBorder(),
@@ -172,7 +172,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
               const SizedBox(height: 16),
               DropdownButtonFormField<Climate>(
-                value: _selectedClimate,
+                initialValue: _selectedClimate,
                 decoration: const InputDecoration(
                   labelText: 'Climate',
                   border: OutlineInputBorder(),
